@@ -1,8 +1,12 @@
-Ukrainian software engineer studying at CODE in Berlin. I build [Hivemind](https://apps.apple.com/app/id6737344456) and [Brainjuice](https://apps.apple.com/app/id6759610120) at Aether (Expo for iOS and [web](https://app.gethivemind.app/), Hono backend), where I rebuilt the AI lesson pipeline (72k+ installs) and took the web app to launch.
+Embedded C++ and software engineer in Berlin. ADCS firmware on CODESat1, the Drebbel radar sensor, apps at Aether.
 
-With two friends I'm building [Drebbel](https://drebbellabs.com/), a wall-mounted radar and WiFi sensor for camera-free night alerts in care homes. I work on the sensor, the app, and the site.
+I'm from Ukraine and study software engineering at CODE University Berlin.
 
-At uni I'm ADCS lead on CODESat1, a student 1U CubeSat, writing the C++ I2C HAL and magnetometer driver for the onboard computer.
+At CODE I'm ADCS lead on CODESat1, a five-student 1U CubeSat. I write the C++ I2C HAL and LIS2MDL magnetometer driver for the onboard computer, and I'm bringing the hardware up. Public firmware: [freertos-blackpill](https://github.com/MaryanPrydatko/freertos-blackpill), FreeRTOS on an STM32F411 Black Pill for an RTOS course.
+
+Since October 2026 I'm building [Drebbel](https://drebbellabs.com/) with two friends from CODE, a wall-mounted radar and WiFi sensor for camera-free night alerts in care homes. It's a first prototype, and I'm looking for the first care-home pilots. I build the sensor software, the phone app, and the site.
+
+Working student at Aether Technologies. I build [Hivemind](https://apps.apple.com/app/id6737344456) (72,000+ installs) and [Brainjuice](https://apps.apple.com/app/id6759610120) in Expo/React Native, with Hono, PostgreSQL, and the Hivemind [web app](https://app.gethivemind.app/). I rebuilt the AI lesson pipeline and took the web app to launch.
 
 ### Built
 
@@ -21,4 +25,4 @@ At uni I'm ADCS lead on CODESat1, a student 1U CubeSat, writing the C++ I2C HAL 
 
 Outside code: bouldering, reading philosophy, and [writing](https://maryan.dev/blog/).
 
-[maryan.dev](https://maryan.dev/) · [X](https://x.com/maryanprydatko) · [LinkedIn](https://www.linkedin.com/in/maryan-prydatko/) · [Email](mailto:maryan.prydatko1@gmail.com)
+[maryan.dev](https://maryan.dev/) · [X](https://x.com/maryanprydatko) · [LinkedIn](https://www.linkedin.com/in/maryan-prydatko/) · [Email](mailto:hello@maryan.dev)
