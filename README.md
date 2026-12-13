@@ -16,6 +16,8 @@ At Aether, I build [Hivemind](https://apps.apple.com/app/id6737344456) and [Brai
 
 ### Open source
 
+In T3 Code, I [made sidebar cards grow with the font size](https://github.com/pingdotgg/t3code/pull/45609) so the last line stays visible.
+
 I fixed two bugs in Software Mansion's React Native libraries. On iOS, [inline code stayed small](https://github.com/software-mansion/enriched-markdown/pull/828) when you increased the text size. On the web, [importing StreamdownText could crash the app](https://github.com/software-mansion-labs/react-native-streamdown/pull/28) before it rendered.
 
 Outside work, I go bouldering, read philosophy and [write](https://maryan.dev/blog/).
