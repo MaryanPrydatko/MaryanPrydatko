@@ -8,6 +8,7 @@ At Aether, I build [Hivemind](https://apps.apple.com/app/id6737344456) and [Brai
 
 ### Side projects
 
+- I help organize [HOME/HOMELAND](https://home-land.art/), an international student art exhibition about what home means. I built the submission form and online gallery with React and Supabase.
 - [Murmur](https://github.com/MaryanPrydatko/murmur) is my fork of [Handy](https://github.com/cjpais/Handy). It transcribes meetings on your computer, labels each speaker and saves the notes in Obsidian.
 - [Space Calendar](https://github.com/MaryanPrydatko/obsidian-space-calendar) puts my Google Calendar events and Kanban cards side by side in Obsidian.
 - [uivet](https://github.com/MaryanPrydatko/uivet) caught a missing price on the third run of the same prompt. I built it to test AI-generated interfaces and [compared six models](https://maryanprydatko.github.io/uivet/).
